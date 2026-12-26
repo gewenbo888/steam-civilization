@@ -939,7 +939,7 @@ export default function Page() {
       </section>
 
       {/* SOVEREIGN INFRASTRUCTURE FUNNEL */}
-      <section className="px-6 pb-16 md:px-12">
+      <section id="psyverse-sovereign-funnel" className="px-6 pb-16 md:px-12">
         <div className="mx-auto max-w-5xl rounded-xl border border-ember-600/35 bg-coal/80 p-6 md:p-8">
           <div className="label-mono mb-2">
             Sovereign Infrastructure · 独立建设者主权基础设施
@@ -951,22 +951,23 @@ export default function Page() {
             别再让 12% 平台抽成吞噬你的现金流
           </p>
           <p className="font-serif text-sm text-steam-300 leading-relaxed mb-2">
-            After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.
+            After 30 days testing 83 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 83 MCP/x402 APIs and bundled 81 self-hosted kits ($59 vs $1,739, save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.
           </p>
           <p className="zh text-xs text-steam-400 leading-relaxed mb-5">
-            经过 29 天 180 轮实测 79 款在线工具，所以我们将 79 个 MCP/x402 接口、77 套自托管源码包（$59 对比 $1,663）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。
+            经过 30 天 180 轮实测 83 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 83 个 MCP/x402 接口、81 套自托管源码包（$59 对比 $1,739，立省 $1,680）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。
           </p>
           <div className="grid sm:grid-cols-2 gap-4 mb-4">
-            <a href="https://psyverse.fun/pay?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-iron-700 bg-iron-900/60 p-4 hover:border-brass-400 transition-colors">
+            <a href="https://psyverse.fun/pay?src=steam-civilization&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-iron-700 bg-iron-900/60 p-4 hover:border-brass-400 transition-colors">
               <div className="font-mono text-[0.62rem] uppercase tracking-wider text-brass-400">FLAGSHIP TREATISE · $29 / ¥99</div>
               <div className="font-serif text-base text-steam-100 mt-1">Reality Sovereignty Digital Edition · 《现实主权》数字版 →</div>
             </a>
-            <a href="https://sovereign-ai.psyverse.fun/?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-iron-700 bg-iron-900/60 p-4 hover:border-ember-500 transition-colors">
-              <div className="font-mono text-[0.62rem] uppercase tracking-wider text-ember-400">PRODUCTION BUNDLE · $59 VS $1,663</div>
-              <div className="font-serif text-base text-steam-100 mt-1">Sovereign AI Hub (79 Tools · 77 Kits) →</div>
+            <a href="https://psyverse.fun/pay?src=steam-civilization&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-iron-700 bg-iron-900/60 p-4 hover:border-ember-500 transition-colors">
+              <div className="font-mono text-[0.62rem] uppercase tracking-wider text-ember-400">PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)</div>
+              <div className="font-serif text-base text-steam-100 mt-1">Sovereign AI Hub (83 Tools · 81 Kits) →</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs text-steam-400">
+            <a href="https://sovereign-ai.psyverse.fun/?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">83 Live MCP/x402 Tools · 83 款在线工具 ↗</a>
             <a href="https://ai-for-money.psyverse.fun/?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">AI for Money Playbooks · 搞钱配方库 ↗</a>
             <a href="https://psyverse.fun/payment?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">Official Settlement (WeChat · Alipay · USDC · PayPal) ↗</a>
           </div>
