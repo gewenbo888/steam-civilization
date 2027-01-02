@@ -951,10 +951,10 @@ export default function Page() {
             别再让 12% 平台抽成吞噬你的现金流
           </p>
           <p className="font-serif text-sm text-steam-300 leading-relaxed mb-2">
-            After 30 days testing 83 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 83 MCP/x402 APIs and bundled 81 self-hosted kits ($59 vs $1,739, save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.
+            After 30 days testing 135 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 135 MCP/x402 APIs and bundled 133 self-hosted kits ($59 vs $2,727, save $2,668) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.
           </p>
           <p className="zh text-xs text-steam-400 leading-relaxed mb-5">
-            经过 30 天 180 轮实测 83 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 83 个 MCP/x402 接口、81 套自托管源码包（$59 对比 $1,739，立省 $1,680）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。
+            经过 30 天 180 轮实测 83 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 135 个 MCP/x402 接口、133 套自托管源码包（$59 对比 $2,727，立省 $2,668）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。
           </p>
           <div className="grid sm:grid-cols-2 gap-4 mb-4">
             <a href="https://psyverse.fun/pay?src=steam-civilization&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-iron-700 bg-iron-900/60 p-4 hover:border-brass-400 transition-colors">
@@ -962,13 +962,14 @@ export default function Page() {
               <div className="font-serif text-base text-steam-100 mt-1">Reality Sovereignty Digital Edition · 《现实主权》数字版 →</div>
             </a>
             <a href="https://psyverse.fun/pay?src=steam-civilization&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-iron-700 bg-iron-900/60 p-4 hover:border-ember-500 transition-colors">
-              <div className="font-mono text-[0.62rem] uppercase tracking-wider text-ember-400">PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)</div>
-              <div className="font-serif text-base text-steam-100 mt-1">Sovereign AI Hub (83 Tools · 81 Kits) →</div>
+              <div className="font-mono text-[0.62rem] uppercase tracking-wider text-ember-400">PRODUCTION BUNDLE · $59 VS $2,727 (SAVE $2,668)</div>
+              <div className="font-serif text-base text-steam-100 mt-1">Sovereign AI Hub (135 Tools · 133 Kits) →</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs text-steam-400">
-            <a href="https://sovereign-ai.psyverse.fun/?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">83 Live MCP/x402 Tools · 83 款在线工具 ↗</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">135 Live MCP/x402 Tools · 83 款在线工具 ↗</a>
             <a href="https://ai-for-money.psyverse.fun/?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">AI for Money Playbooks · 搞钱配方库 ↗</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=steam-civilization&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">⚡ $9 Top-5 Starter Pack ↗</a>
             <a href="https://psyverse.fun/payment?src=steam-civilization" target="_blank" rel="noopener noreferrer" className="hover:text-brass-300">Official Settlement (WeChat · Alipay · USDC · PayPal) ↗</a>
           </div>
         </div>
